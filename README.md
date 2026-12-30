@@ -19,7 +19,7 @@ Paste your code and your traceback, and Ouroboros explains the cause of the prob
 ## Run it
 
 1. Install [Ollama](https://ollama.com).
-2. Download the model file (GGUF) from [Google Drive](https://drive.google.com/drive/folders/1EM6PbvfSRyj3IZQyU9VpYBPedHKP3cHi?usp=drive_link) into a new folder.
+2. Download the model file (GGUF) from [Hugging Face](https://huggingface.co/Amin-79E/Ouroboros) into a new folder.
 3. In that folder, create a file named `Modelfile` containing one line (use the exact name of the downloaded file):
 
    ```
@@ -83,7 +83,7 @@ Fine-tuning did not make the model dramatically better at basic Python debugging
 
 ## License
 
-This project is licensed under the Apache License 2.0. See the LICENSE file for details
+This project is licensed under the Apache License 2.0. See the LICENSE file for details.
 
 The model is a fine-tune of Qwen2.5-Coder-7B-Instruct. The model weights are covered by the license of the base model. See the [Qwen2.5-Coder model card](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) for its terms.
 
