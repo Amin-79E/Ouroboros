@@ -83,9 +83,9 @@ Fine-tuning did not make the model dramatically better at basic Python debugging
 
 ## License
 
-The code in this repository (the chat interface) is released under the [MIT License](LICENSE).
+This project is licensed under the Apache License 2.0. See the LICENSE file for details
 
-The model is a fine-tune of Qwen2.5-Coder-7B-Instruct. The model weights are covered by the license of the base model, not by this repository's MIT license. See the [Qwen2.5-Coder model card](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) for its terms.
+The model is a fine-tune of Qwen2.5-Coder-7B-Instruct. The model weights are covered by the license of the base model. See the [Qwen2.5-Coder model card](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) for its terms.
 
 > This project is primarily an experiment in fine-tuning, evaluation, and analyzing LLM behavior.
 
